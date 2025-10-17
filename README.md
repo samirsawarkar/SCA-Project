@@ -46,8 +46,8 @@ This project provides end-to-end supply chain analytics including:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/supply-chain-analytics.git
-cd supply-chain-analytics
+git clone https://github.com/samirsawarkar/SCA-Project.git
+cd SCA-Project
 ```
 
 2. Install required dependencies:
@@ -72,7 +72,7 @@ The project uses real supply chain data from Kaggle. The notebooks will automati
 ## Project Structure
 
 ```
-supply-chain-analytics/
+SCA-Project/
 ├── 01_data_analysis.ipynb          # Initial data analysis and KPIs
 ├── 02_demand_forecasting.ipynb     # Demand forecasting models
 ├── 03_inventory_optimization.ipynb # Inventory optimization techniques
@@ -130,6 +130,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-Your Name - [@yourusername](https://github.com/yourusername)
+Samir Sawarkar - [@samirsawarkar](https://github.com/samirsawarkar)
 
-Project Link: [https://github.com/yourusername/supply-chain-analytics](https://github.com/yourusername/supply-chain-analytics)
+Project Link: [https://github.com/samirsawarkar/SCA-Project](https://github.com/samirsawarkar/SCA-Project)
